@@ -1,0 +1,26 @@
+name: Protocol tests
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  host-tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Compile and run protocol regression tests
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p out/tests
+          for name in date filter uds workflow transfer; do
+            cc -std=c11 -O2 -DmainCRTStartup=main "native/${name}_test.c" -o "out/tests/${name}"
+            "out/tests/${name}"
+            printf '%s passed\n' "$name"
+          done

@@ -1,0 +1,39 @@
+name: Compatibility or diagnostic issue
+description: Report a supported-combination problem without posting private backups.
+body:
+  - type: markdown
+    attributes:
+      value: "Do not attach private backups, VINs, serial numbers, credentials, proprietary libraries or firmware. Stop after an uncertain write; do not repeat Enable to collect more logs."
+  - type: input
+    id: app
+    attributes:
+      label: App version
+      placeholder: "1.7.1"
+    validations:
+      required: true
+  - type: textarea
+    id: hardware
+    attributes:
+      label: Scanner and radio compatibility
+      description: Scanner model, Android version, Autel app version, radio part number and firmware train. Omit unique serial numbers.
+    validations:
+      required: true
+  - type: dropdown
+    id: action
+    attributes:
+      label: Action that stopped
+      options:
+        - Offline library check
+        - DT30 version read
+        - 5F read
+        - Enable
+        - Backup export
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Sanitized result
+      description: Include the final state/error code. Redact personal data and local paths. Describe whether any write was attempted or positively acknowledged.
+    validations:
+      required: true
