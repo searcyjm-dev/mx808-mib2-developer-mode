@@ -22,7 +22,7 @@ The owner independently confirmed that the engineering menu became available. Bo
 
 An earlier direct flag write without preparation received NRC 24. The ordered preparation plus flag write succeeded; this does not isolate whether each preparation step is independently necessary or prove compatibility with other units.
 
-No vehicle firmware was flashed. Engineering-menu access does not establish a clock synchronization fix.
+No vehicle firmware was flashed. The confirmed outcome was Developer Mode enabled with engineering-menu access.
 
 ## Automated and mocked checks
 

@@ -12,4 +12,4 @@ Successfully enabled Developer Mode on the tested Jetta/TechniSat combination, w
 - Treats only exact metadata-read NRC 31 refusals as unavailable history; continuing requires a separate confirmation.
 - Requires verified private and persistent backups before any write, records unknown history honestly, and never automatically retries a write.
 
-Earlier exploratory versions are not public releases. Personal working files and earlier device reports are not part of this repository. The clock issue remains separate and unresolved.
+Earlier exploratory versions are not public releases. Personal working files and earlier device reports are not part of this repository.

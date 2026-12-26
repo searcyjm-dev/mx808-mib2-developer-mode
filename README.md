@@ -4,7 +4,7 @@ An Android app that enabled the engineering menu on a **2017 Volkswagen Jetta** 
 
 The tested release is **1.7.1**. The radio acknowledged the preparation writes and Developer Mode change, returned `243F=01` on read-back, and the vehicle owner confirmed that the engineering menu became available.
 
-**This enables Developer Mode. It does not fix the original infotainment clock synchronization problem.** Compatibility is deliberately narrow: the app checks the radio identity and the exact installed Autel library hashes. Other radios, firmware versions, scanners and Android versions are unverified.
+Compatibility is deliberately narrow: the app checks the radio identity and the exact installed Autel library hashes. Other radios, firmware versions, scanners and Android versions are unverified.
 
 ## Tested combination
 
@@ -53,7 +53,7 @@ The confirmation and source code restrict Enable to these ordered writes:
 
 Each write needs a positive matching acknowledgement before the next. The app does not insert extra reads between those writes, does not automatically replay them, and attempts to return to the default diagnostic session afterward.
 
-This changes tester/date metadata as well as Developer Mode. The F199 date is a diagnostic record; it does not set the infotainment clock. No ECU reset, firmware flash, coding, security-key calculation or arbitrary diagnostic command entry is implemented.
+This changes tester/date metadata as well as Developer Mode. F199 stores the displayed diagnostic record date. No ECU reset, firmware flash, coding, security-key calculation or arbitrary diagnostic command entry is implemented.
 
 ## Keep your backups
 
