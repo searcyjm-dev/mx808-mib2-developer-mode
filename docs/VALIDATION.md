@@ -4,7 +4,7 @@ The public Windows build passed the five host regression suites (date, filter, U
 
 ## Observed on the vehicle
 
-One original MX808/DT30 and one 2017 Jetta radio were tested. The radio returned software part 5C0035684B and software 0368; hardware H31 and train MST2_US_VW_PQ_P0368T were reported by the owner.
+One original MX808/DT30 and one 2017 Jetta radio were tested. Other Autel models may work, but no other scanner model has been tested. The radio returned software part 5C0035684B and software 0368; hardware H31 and train MST2_US_VW_PQ_P0368T were reported by the owner.
 
 The successful action returned:
 

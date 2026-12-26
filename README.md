@@ -4,7 +4,7 @@ An Android app that enabled the engineering menu on a **2017 Volkswagen Jetta** 
 
 The tested release is **1.7.1**. The radio acknowledged the preparation writes and Developer Mode change, returned `243F=01` on read-back, and the vehicle owner confirmed that the engineering menu became available.
 
-Compatibility is deliberately narrow: the app checks the radio identity and the exact installed Autel library hashes. Other radios, firmware versions, scanners and Android versions are unverified.
+**Other Autel models may work, but have not been tested.** Successful use has only been confirmed on the original MX808 setup below. The app checks the radio identity and the exact installed Autel library hashes. Other radios, firmware versions and Android versions are also unverified.
 
 ## Tested combination
 
